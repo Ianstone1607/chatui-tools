@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+.env
+*.pdf
+*.pyc
+
+# Git can't match by file size, so it can't natively exclude files over
+# 50MB here. checkpoint() enforces that limit itself (appending oversized
+# paths below and unstaging them) before every commit, because GitHub
+# hard-rejects any push containing a file over 100MB.
